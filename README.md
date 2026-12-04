@@ -80,7 +80,7 @@ Originally a Behringer Neutron was used for recording Pbindef's `\pad_intro`, `\
 
 ## Inspirations
 
-Geat tutorial series of [Eli Fieldsteel](https://www.youtube.com/@elifieldsteel) and valuable experimental videos by [Nathan Ho](https://www.youtube.com/@synth_def).
+Great tutorial series of [Eli Fieldsteel](https://www.youtube.com/@elifieldsteel) and valuable experimental videos by [Nathan Ho](https://www.youtube.com/@synth_def).
 
 ## Future
 
