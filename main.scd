@@ -332,7 +332,7 @@ ServerQuit.removeAll;
                     // Notify listeners that the pattern has stopped
                     ~patternStateManager.(name, false);
                 } {
-                    ~evnts[name].play(clock, quant: 1); 
+                    ~evnts[name].play(clock, quant: 1);
 
                     // Notify listeners that the pattern has started
                     ~patternStateManager.(name, true);
@@ -346,10 +346,9 @@ ServerQuit.removeAll;
 };
 
 
-// WARNING: remove this when beat visualizer becomes extension!
+// Accent pattern generator.
 ~fillAccents = { |beats, clicks, accentOn|
-    // Accent pattern generator.
-    // the param `accentOn` can be either:
+    // The param `accentOn` can be either:
     // - an Integer indicating which click to accent (1-based index),
     //   e.g. 1 for the first click, 2 for the second click, etc.
     // - an Array of click indices to accent, e.g. [1, 3] for accents on the
@@ -364,7 +363,7 @@ ServerQuit.removeAll;
     // third clicks - in this case the resulting pattern would be [1, 0, 1, 0]
     // for 4 clicks per beat.
     //
-    // Warning: invalid values (such as negative integers or val;ues that exceed
+    // Warning: invalid values (such as negative integers or values that exceed
     // the number of clicks per beat) will result in no accents being applied.
     var accents;
     case 

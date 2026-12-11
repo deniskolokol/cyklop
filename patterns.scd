@@ -43,8 +43,7 @@ if (pdupClass.notNil) {
 ~scheduler = TempoClock.new(~bpm/60)
     .schedAbs(0, { ~scheduler.beatsPerBar_(~beatsPerBar) });
 
-// Warning: every event that should be controlled by MIDI
-// should be defined as Pdef!
+// Warning: every event to be controlled by MIDI should be defined as Pdef!
 ~evnts = Dictionary.new;
 
 // 1 bar straignt patterns.
